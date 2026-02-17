@@ -85,26 +85,26 @@ const app = createApp({
       catalogIndex: catalogPlugin.routes.catalogIndex,
     });
   },
-  themes: [
-    {
-      id: 'cnoe-light-theme',
-      title: 'Light Theme',
-      variant: 'light',
-      icon: <LightIcon />,
-      Provider: ({ children }) => (
-        <UnifiedThemeProvider theme={cnoeLightTheme} children={children} />
-      ),
-    },
-    {
-      id: 'cnoe-dark-theme',
-      title: 'Dark Theme',
-      variant: 'dark',
-      icon: <LightIcon />,
-      Provider: ({ children }) => (
-        <UnifiedThemeProvider theme={cnoeDarkTheme} children={children} />
-      ),
-    },
-  ],
+ themes: [
+  {
+    id: 'compass-light',              // was 'cnoe-light-theme'
+    title: 'Compass Light',           // was 'Light Theme'
+    variant: 'light',
+    icon: <LightIcon />,
+    Provider: ({ children }) => (
+      <UnifiedThemeProvider theme={cnoeLightTheme} children={children} />
+    ),
+  },
+  {
+    id: 'compass-dark',               // was 'cnoe-dark-theme'
+    title: 'Compass Dark',            // was 'Dark Theme'
+    variant: 'dark',
+    icon: <LightIcon />,
+    Provider: ({ children }) => (
+      <UnifiedThemeProvider theme={cnoeDarkTheme} children={children} />
+    ),
+  },
+],
 });
 
 const routes = (
